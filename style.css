@@ -1,0 +1,363 @@
+/* CSS reset */
+*{
+    margin :0;/*remove default spacing around elements */
+    padding :0;/*remove default inside spacing like in <ul>*/
+    box-sizing : border-box;/*By default The padding and border are added on top of the width .Now the browser includes padding and border inside the specified width*/
+}
+
+body{
+    font-family:'Montserrat',sans-serif;
+    background-color: #F5F5DC;
+    color : black;
+    padding-top: 60px;
+   /* line-height: 1.4; /*  spacing between lines */ /*Changes*/
+   overflow-x: hidden; /*  stop sideways scrolling */ /*Changes*/
+}
+@media(max-width:768px){
+   body{ padding-top: 40px;
+   }
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+/* ---------- HEADER ----------- */
+header{
+    background-color: #161515;
+    position : fixed;/*Header remain visible while scrolling*/
+    width : 100%;
+    top :0;
+    z-index: 1000;
+    padding : 10px 0;
+    /* transition: all 0.4s ease; => smooth animations */
+}
+
+.container-navbar{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-logo, .link ,.registration{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        text-decoration: none;
+
+}
+.hamburger{
+    display: none;
+}
+
+@media(max-width:768px){
+.hamburger{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    background :none;/*background: none;*/
+    border: none;/*Remove the default border*/
+    cursor: pointer;
+}
+.hamburger span{
+    display: block;
+    width: 24px;
+    height: 2px;
+    background-color: #D4AF37;
+    border-radius: 2px;
+    transition:  all 0.3s ease;
+}
+.link,
+.registration{
+    display: none;
+}
+.nav-mobile-open .link{
+     display: flex !important;
+        flex-direction: column;
+        position: absolute;
+        top: 40px;
+        left: 0;
+        width: 100%;
+        background-color: #161515;
+        padding: 20px;
+        gap: 16px;
+        z-index: 999;
+    
+}
+}
+/*   LOGO */
+
+.nav-logo{
+         gap: 5px;
+        color: #D4AF37; /*Coffee gold*/
+        font-size: 24px;
+}
+
+.logo-text{
+    font-family:'Playfair Display',serif;
+     font-weight: 900;
+     color :#6F4E37 ;/*Coffee medium*/ 
+
+}
+.logo-text span{
+    color: #D4AF37; /*Coffee gold*/
+}
+
+/* LINK TO*/
+
+.link {
+    gap: 20px;
+    list-style: none;/*Remove bullets*/
+}
+
+nav a{
+    text-decoration: none; /*remove underline*/
+    color :#6F4E37 ;/*Coffee medium*/ 
+    position: relative; /* Set reference point for after underline otherwise that goes anywhere*/
+}
+
+nav a::after{
+    content: ""; /* Create an empty invisible box */
+    position: absolute;
+    left: 0;
+    bottom: -3px;
+
+    width: 0; /* Initially the underline is invisible. */
+    height: 1px;
+
+    background-color: #D4AF37;
+    transition: width 0.3s ease;/*animate it smoothly over 0.3 seconds(0 → 100%) */
+}
+
+nav a:hover::after{
+    width: 100%;
+}
+
+/* Registration */
+.registration{
+    gap: 20px;
+}
+
+.btn{
+    text-decoration: none;
+    color :#6F4E37 ;/*Coffee medium*/
+    display: inline-block;
+    padding: 5px;
+    border: none;
+    border-radius: 20px;
+}
+.btn.btn-primary{
+    padding: 10px;
+    display: inline-block;
+    background-color:#6F4E37 ;
+    color: white;
+}
+.btn.btn-secondary{
+    padding: 10px;
+    border: 1px solid #6F4E37  ;
+}
+
+/*--------------HOME---------------*/
+.home{
+        height : 100vh;
+       display: flex;
+      /* align-items: center;*/
+       position : relative;
+
+}
+.container-home{
+    background-color: black;
+    color: white;
+     padding: 80px 40px;
+   /* overflow: hidden;*/
+
+}
+.home-subtitle{
+    color :#6F4E37 ;
+}
+.home-main{
+    padding: 80px 0px;
+}
+
+.home-title{
+     padding: 20px 0px;
+     font-size: 40px;
+     letter-spacing: 1px;
+}
+.home-title span{
+    color:#D4AF37 ;
+}
+@media(max-width:768px){
+   .home{
+    height: auto;
+    flex-direction: column;
+   }
+   .container-home{
+    padding: 40px 20px ;
+    width: 100%;
+   }
+   .home > img{
+        width: 100% !important; /* override the inline width="40%" */
+        max-height: 500px;
+        object-fit: cover;
+
+   }
+   .home-title{
+    font-size: 28px;
+   }
+}
+
+/************* PRODUCT *************/
+.products{
+    height: 130vh;
+    background-color: black;
+    position: relative;
+    color: white;
+    padding: 60px 0px;
+    border-top: 1.5px solid #D4AF37;
+}
+.products-header{
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 50px ;
+    letter-spacing: 0.5px;
+}
+.products-subtitle{
+    font-size: 20px;
+    color: #D4AF37;
+    margin-bottom:10px;
+}
+.products-title{
+    font-size:42px;
+    color: #D4AF37;
+    margin-bottom: 20px;
+}
+
+.products-grid{
+    display:flex;
+    justify-content: space-between;
+    gap:20px;
+    padding:0px 40px;
+    flex-wrap:wrap;/* so cards don't overflow on smaller screens */
+}
+.product-one,
+.product-two,
+.product-three{
+    flex:1 1 280px;/* grow, shrink, min-width */
+    max-width: 32%;
+    background: black;
+    border: 0.5px solid #D4AF37;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+}
+.product-img img{
+    width:100%;
+    height:45vh;
+    object-fit:cover;/* keeps image proportional */
+    display:block;
+}
+.product-one .product-img img{
+    object-position: top;
+}
+.product-two .product-img img{
+    object-position: center;
+}
+.product-info{
+    padding: 10px;
+     gap:2px;
+}
+.product-tag{
+    font-family: fantasy;
+    font-size: small;
+}
+.product-desc{
+    font-size: x-small;
+    padding-top: 2px;
+}
+.rating{
+   color: #D4AF37;
+    padding-top: 2px;
+}
+
+@media (max-width:768px){
+    .products{
+        height: auto;
+    }
+    .product-one,
+    .product-two,
+    .product-three {
+        flex: 1 1 45%;
+        max-width: 48%;
+    }
+}
+@media (max-width:768px){
+    .products{
+        height: auto;
+    }
+    .product-one,
+    .product-two,
+    .product-three {
+        flex: 1 1 100%;
+        max-width: 100%;
+    }
+    .product-img img{
+        height: 30vh;
+    }
+}
+             /****** FOOTER *********/
+footer{
+    height:60vh;
+    width: 100%;
+    background-color: #3a2414;
+    border-top: 1.5px solid #D4AF37 ;
+}
+.about{
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+.aboutcafe,
+.Location,
+.Contact{
+    flex:1;
+    margin: 20px;
+    padding: 20px;
+}
+.footer-heading{
+    font-size: 20px;
+    color: #F5F5DC;
+    font-family:fantasy;
+    padding: 10px;
+}
+.footer-desc{
+    color: #5a3922;
+    padding: 10px 5px;
+}
+.footer-subheading{
+    color: #c0a592;
+    font-size: medium;
+    font: lighter;
+    font-family: 'Times New Roman', Times, serif;
+    padding-top: 5px;
+}
+
+@media(max-width :768px){
+    footer{
+        height: auto;
+    }
+    .about{
+        flex-direction: column;
+    }
+    .aboutcafe,
+    .Location,
+    .Contact{
+    margin: 10px;
+    padding: 15px;
+   }
+}

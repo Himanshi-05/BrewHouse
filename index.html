@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BrewHouse</title>
+    <!--Link to font awesome for inserting icons-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!--Link to css file-->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <header>
+        <div class="container-navbar">
+            <button class="hamburger" id="hamburger" >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <a href="#" class="nav-logo">
+                <!--Coffee cup icon-->
+                <i class="fa-solid fa-mug-hot logo-icon"></i>
+                <!--seperate span tag use to style only House part-->
+                <div class="logo-text">Brew<span>House</span></div>
+            </a>
+            <nav>
+                <ul class="link">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#footer">Locations</a></li>
+                    <li><a href="#footer">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="registration">
+                <a href="#" class="btn btn-secondary sign-in">Sign In</a>
+                <a href="#" class="btn btn-primary order-online">Order Online</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="home" class="home">
+        <div class="container-home">
+            <div class="home-subtitle">
+                <i class="fa-solid fa-seedling"></i>
+                Ethically Sourced Beans
+            </div>
+            <div class="home-main">
+                <h1 class="home-title">Artisan Coffee<br><span>Crafted with Passion</span></h1>
+                <p class="home-main-paragh">Discover single-origin coffees roasted to perfection in small batches for
+                    exceptional flavor .Experience the journey from bean to cup with our master roasters .</p>
+            </div>
+            <div class="hero-buttons">
+                <a href="#products" class="btn btn-primary">Explore our blends</a>
+                <a href="#footer" class="btn btn-secondary">Visit our cafe</a>
+            </div>
+        </div>
+        <img src="home.jpg" alt="Home" width="40%">
+    </section>
+
+    <section id="products" class="products">
+        <div class="container-products">
+            <div class="products-header">
+                <div class="products-subtitle">Our Selection</div>
+                <h2 class="products-title">Signature Coffee Blends</h2>
+                <p class="products-paragh">Each batch is carefully roasted to highlight the unique characteristics of
+                    the beans</p>
+            </div>
+                <div class="products-grid">
+                    <div class="product-one">
+                        <div class="product-img"><img src="mocha.jpg" alt="Mocha" ></div>
+                        <div class="product-info">
+                            <div class="product-tag">BESTSELLER</div>
+                            <h3 class="product-name">Mocha</h3>
+                            <p class="product-desc">A rich blend of bold espresso and velvety chocolate, topped with steamed milk and whipped cream. The perfect treat for chocolate lovers.</p>
+                            <div class="product-footer">
+                                <div class="product-price">$18.99</div>
+                                <div class="rating">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star-half"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-two">
+                        <div class="product-img"><img src="cappucino.jpg" alt="Cappucino" ></div>
+                        <div class="product-info">
+                            <div class="product-tag">OUR  SPECIALITY</div>
+                            <h3 class="product-name">Cappucino</h3>
+                            <p class="product-desc">Classic Italian espresso topped with a thick layer of velvety foam. Smooth, bold, and beautifully balanced — a timeless morning favourite.</p>
+                            <div class="product-footer">
+                                <div class="product-price">$16.99</div>
+                                <div class="rating">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-three">
+                        <div class="product-img"><img src="espresso.jpg" alt="Espresso" ></div>
+                        <div class="product-info">
+                            <div class="product-tag">NEW</div>
+                            <h3 class="product-name">Espresso</h3>
+                            <p class="product-desc">Pure, concentrated coffee at its finest. Sourced from single-origin beans and pulled to perfection — intense, aromatic, and deeply satisfying.</p>
+                            <div class="product-footer">
+                                <div class="product-price">$17.99</div>
+                                <div class="rating">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>                                        
+
+
+                </div>
+
+        </div>
+    </section>
+  <footer id="footer">
+    <div class="about">
+    <div class="aboutcafe">
+        <h2 class="footer-heading">About  BrewHouse</h2>
+        <hr>
+        <p class="footer-desc">Artisian coffee roasters dedicated to quality, sustainability, and the perfect cup.</p>
+    </div>
+     <div class="Location">
+        <h2 class="footer-heading">Location</h2>
+        <hr>
+        <h3 class="footer-subheading"><i class="fa-solid fa-location-dot"></i> Downtown Cafe</h3>
+        <p class="footer-desc">123 Coffee Street, City Center</p>
+        <p class="footer-desc"><i class="fa-solid fa-clock"></i> Open Daily:<br>8:00AM - 10:00PM</p>
+    </div>
+    <div class="Contact">
+        <h2 class="footer-heading">Contact Us</h2>
+        <hr>
+        <h3 class="footer-subheading"><i class="fa-solid fa-phone"></i> Phone</h3>
+        <p class="footer-desc">123-4567</p>
+        <h3 class="footer-subheading"><i class="fa-solid fa-envelope"></i> Email</h3>
+        <p class="footer-desc">hello@brewhouse.com</p>
+        <h3 class="footer-subheading"><i class="fa-brands fa-sistrix"></i> Website</h3>
+        <p class="footer-desc">www.brewhouse.com</p>
+    </div>
+    </div>
+  </footer>
+    <script src="script.js"></script>
+   
+</body>
+
+</html>
